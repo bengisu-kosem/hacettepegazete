@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Gazete Hacettepe Haber Portalı</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f2f5; margin: 0; padding: 20px; }
+        .header { background: #ce1126; color: white; padding: 20px; text-align: center; border-radius: 8px; margin-bottom: 20px; }
+        .nav { text-align: center; margin-bottom: 30px; }
+        .nav a { background: #fff; padding: 10px 20px; text-decoration: none; color: #333; border-radius: 5px; border: 1px solid #ddd; margin: 5px; font-weight: bold; }
+        .nav a:hover { background: #eee; }
+        .news-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; max-width: 1200px; margin: auto; }
+        .news-card { background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .news-card img { width: 100%; height: 200px; object-fit: cover; }
+        .news-card-content { padding: 15px; }
+        .news-card h3 { margin: 0 0 10px 0; font-size: 1.2rem; color: #1c1e21; }
+        .news-card p { color: #606770; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>Hacettepe Haber Üst Veri Servisi</h1>
+    <p>Semantik Web ve Veri Otomasyonu Projesi</p>
+</div>
+
+<div class="nav">
+    <a href="api.php" target="_blank">JSON API'yi Görüntüle</a>
+    <a href="metadata.xml" target="_blank">Dublin Core XML</a>
+    <a href="https://github.com/KULLANICI_ADIN" target="_blank">GitHub Deposu</a>
+</div>
+
+<div class="news-container" id="haberler">
+    <p style="text-align:center; width:100%;">Haberleri canlı listelemek için lütfen <strong><a href="haberler.php">Buraya Tıklayın</a></strong>.</p>
+</div>
+
+</body>
+</html>
